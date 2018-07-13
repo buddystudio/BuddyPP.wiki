@@ -15,7 +15,7 @@
 * [3.4  烧录程序](https://github.com/buddystudio/BuddyPP/wiki/%E7%83%A7%E5%BD%95%E7%A8%8B%E5%BA%8F)
 
 ## 4 交互式编程
-* [4.1  变量的定义](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.1  变量的定义](https://github.com/buddystudio/BuddyPP/wiki/%E5%8F%98%E9%87%8F%E7%9A%84%E5%AE%9A%E4%B9%89)
 * [4.2  If分支结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
 * [4.3  For循环结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
 * [4.4  While循环结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
