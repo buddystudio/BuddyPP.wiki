@@ -20,7 +20,7 @@
 * [4.3  For循环结构](https://github.com/buddystudio/BuddyPP/wiki/For%E5%BE%AA%E7%8E%AF%E7%BB%93%E6%9E%84)
 * [4.4  While循环结构](https://github.com/buddystudio/BuddyPP/wiki/While%E5%BE%AA%E7%8E%AF%E7%BB%93%E6%9E%84)
 * [4.5  Switch Case分支结构](https://github.com/buddystudio/BuddyPP/wiki/Switch-Case%E5%88%86%E6%94%AF%E7%BB%93%E6%9E%84)
-* [4.6  端口模式定义](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.6  端口模式定义](https://github.com/buddystudio/BuddyPP/wiki/%E7%AB%AF%E5%8F%A3%E6%A8%A1%E5%BC%8F%E5%AE%9A%E4%B9%89)
 * [4.7  数字端口 I/O](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
 * [4.8  模拟端口 I/O](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
 * [4.9  设置延时](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
