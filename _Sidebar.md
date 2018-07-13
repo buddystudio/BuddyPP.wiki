@@ -9,7 +9,7 @@
 * [2.4  可扩展信息栏](https://github.com/buddystudio/BuddyPP/wiki/%E5%8F%AF%E6%89%A9%E5%B1%95%E4%BF%A1%E6%81%AF%E6%A0%8F)
 
 ## 3 开发流程
-* [3.1  连接主控板](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [3.1  连接主控板](https://github.com/buddystudio/BuddyPP/wiki/%E8%BF%9E%E6%8E%A5%E4%B8%BB%E6%8E%A7%E6%9D%BF)
 * [3.2  预设置](http://stackoverflow.com/search?q=kingfisher)
 * [3.3  编写程序](https://github.com/onevcat/Kingfisher/issues/new)
 * [3.4  烧录程序](https://github.com/onevcat/Kingfisher/compare)
