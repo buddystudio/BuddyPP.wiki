@@ -10,15 +10,19 @@ Buddy++是我司旗下工作室BuddyStudio基于Java FX框架开发的开源的A
 
 
 **项目主页与下载地址：**
+
 http://buddy.studio/buddypp
 
 **用户手册下载：**
+
 Buddy++软件使用手册V1.0（简体中文版）下载
 
 **GitHub项目主页：**
+
 https://github.com/buddystudio/BuddyPP
 
 **欢迎大家来邮交流：**
+
 buddystudio@foxmail.com
 
 
