@@ -1,5 +1,5 @@
 ## 1 安装
-* [1.1	安装Buddy++](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [1.1	安装Buddy++](https://github.com/buddystudio/BuddyPP/wiki/%E5%AE%89%E8%A3%85)
 * [1.2	安装驱动程序](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 
 ## 2 界面
