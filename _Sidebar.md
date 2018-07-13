@@ -12,7 +12,7 @@
 * [3.1  连接主控板](https://github.com/buddystudio/BuddyPP/wiki/%E8%BF%9E%E6%8E%A5%E4%B8%BB%E6%8E%A7%E6%9D%BF)
 * [3.2  预设置](https://github.com/buddystudio/BuddyPP/wiki/%E9%A2%84%E8%AE%BE%E7%BD%AE)
 * [3.3  编写程序](https://github.com/buddystudio/BuddyPP/wiki/%E7%BC%96%E5%86%99%E7%A8%8B%E5%BA%8F)
-* [3.4  烧录程序](https://github.com/onevcat/Kingfisher/compare)
+* [3.4  烧录程序](https://github.com/buddystudio/BuddyPP/wiki/%E7%83%A7%E5%BD%95%E7%A8%8B%E5%BA%8F)
 
 ## 4 交互式编程
 * [4.1  变量的定义](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
