@@ -1,1 +1,1 @@
-Welcome to the BuddyPP wiki!
+Welcome to the Buddy++ wiki!
