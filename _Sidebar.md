@@ -1,18 +1,28 @@
-## Getting Started
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+## 1 安装
+* [1.1	安装Buddy++](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [1.2	安装驱动程序](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 
-## Migration Guide
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+## 2 界面
+* [2.1  基础功能菜单](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [2.2  辅助功能菜单](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [2.3  人性化的编辑器](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [2.4  可扩展信息栏](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
-## Communication
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+## 3 开发流程
+* [3.1  连接主控板](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [3.2  预设置](http://stackoverflow.com/search?q=kingfisher)
+* [3.3  编写程序](https://github.com/onevcat/Kingfisher/issues/new)
+* [3.4  烧录程序](https://github.com/onevcat/Kingfisher/compare)
 
-## Information
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+## 4 交互式编程
+* [4.1  变量的定义](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.2  If分支结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.3  For循环结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.4  While循环结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.5  Switch Case分支结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.6  端口模式定义](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.7  数字端口 I/O](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.8  模拟端口 I/O](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.9  设置延时](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.10  串口通讯模板](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.11扩展工具](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
