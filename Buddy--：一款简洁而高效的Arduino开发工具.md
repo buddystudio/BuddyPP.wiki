@@ -1,6 +1,6 @@
 Buddy++是我司旗下工作室BuddyStudio基于Java FX框架开发的开源的Arduino集成开发环境，与Arduino官方的IDE相比除了界面更美观、更简约实用，我们还针对零基础开发者设计了各种特色功能，其交互式的编程方式极大地为入门开发者降低了门槛。
 
-
+![](http://buddy.mongcj.com/wp-content/uploads/2018/07/12.jpg)
 
 **版本更新至：v 1.1.0 beta**
 
