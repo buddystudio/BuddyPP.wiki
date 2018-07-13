@@ -1,5 +1,5 @@
 ## 1 安装
-* [1.1	安装Buddy++](https://github.com/buddystudio/BuddyPP/wiki/%E5%AE%89%E8%A3%85)
+* [1.1	安装Buddy++](https://github.com/buddystudio/BuddyPP/wiki/%E5%AE%89%E8%A3%85%E4%B8%BB%E7%A8%8B%E5%BA%8F)
 * [1.2	安装驱动程序](https://github.com/buddystudio/BuddyPP/wiki/%E5%AE%89%E8%A3%85%E9%A9%B1%E5%8A%A8%E7%A8%8B%E5%BA%8F)
 
 ## 2 界面
