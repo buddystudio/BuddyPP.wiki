@@ -3,7 +3,7 @@
 * [1.2	安装驱动程序](https://github.com/buddystudio/BuddyPP/wiki/%E5%AE%89%E8%A3%85%E9%A9%B1%E5%8A%A8%E7%A8%8B%E5%BA%8F)
 
 ## 2 界面
-* [2.1  基础功能菜单](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [2.1  基础功能菜单](https://github.com/buddystudio/BuddyPP/wiki/%E5%9F%BA%E7%A1%80%E5%8A%9F%E8%83%BD%E8%8F%9C%E5%8D%95)
 * [2.2  辅助功能菜单](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 * [2.3  人性化的编辑器](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 * [2.4  可扩展信息栏](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
