@@ -24,5 +24,5 @@
 * [4.7  数字端口 I/O](https://github.com/buddystudio/BuddyPP/wiki/%E6%95%B0%E5%AD%97%E7%AB%AF%E5%8F%A3-I-O)
 * [4.8  模拟端口 I/O](https://github.com/buddystudio/BuddyPP/wiki/%E6%A8%A1%E6%8B%9F%E7%AB%AF%E5%8F%A3-I-O)
 * [4.9  设置延时](https://github.com/buddystudio/BuddyPP/wiki/%E8%AE%BE%E7%BD%AE%E5%BB%B6%E6%97%B6)
-* [4.10  串口通讯模板](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.10  串口通讯模板](https://github.com/buddystudio/BuddyPP/wiki/%E4%B8%B2%E5%8F%A3%E9%80%9A%E8%AE%AF%E6%A8%A1%E6%9D%BF)
 * [4.11扩展工具](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
