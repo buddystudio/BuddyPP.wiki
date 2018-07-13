@@ -17,7 +17,7 @@
 ## 4 交互式编程
 * [4.1  变量的定义](https://github.com/buddystudio/BuddyPP/wiki/%E5%8F%98%E9%87%8F%E7%9A%84%E5%AE%9A%E4%B9%89)
 * [4.2  If分支结构](https://github.com/buddystudio/BuddyPP/wiki/If%E5%88%86%E6%94%AF%E7%BB%93%E6%9E%84)
-* [4.3  For循环结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [4.3  For循环结构](https://github.com/buddystudio/BuddyPP/wiki/For%E5%BE%AA%E7%8E%AF%E7%BB%93%E6%9E%84)
 * [4.4  While循环结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
 * [4.5  Switch Case分支结构](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
 * [4.6  端口模式定义](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
