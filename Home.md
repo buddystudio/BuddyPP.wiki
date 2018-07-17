@@ -15,7 +15,7 @@ http://buddy.studio/buddypp
 
 **用户手册下载：**
 
-Buddy++软件使用手册V1.0（简体中文版）下载
+[Buddy++软件使用手册V1.0（简体中文版）下载](https://sourceforge.net/projects/buddypp/files/Buddy%2B%2B%20User%20Guide%20V%201-1.pdf/download)
 
 **GitHub项目主页：**
 
