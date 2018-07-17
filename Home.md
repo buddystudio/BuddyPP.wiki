@@ -2,7 +2,7 @@ Buddy++是我司旗下工作室BuddyStudio基于Java FX框架开发的开源的A
 
 ![](http://buddy.mongcj.com/wp-content/uploads/2018/07/12.jpg)
 
-**版本更新至：v 1.1.0 beta**
+**版本更新至：v 1.1.1 beta**
 
 * 更换核心代码编辑器，界面更加友好，支持可视化主题更换，文本样式自定义。
 * 优化编译和烧录功能，提高稳定性和效率。
